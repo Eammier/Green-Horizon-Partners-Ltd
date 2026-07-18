@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
+  
+  --color-primary: #15803D;
+  --color-secondary: #22C55E;
+  --color-lightgreen: #F0FDF4;
+  --color-darkgreen: #14532D;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F0FDF4;
+}
+::-webkit-scrollbar-thumb {
+  background: #15803D;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #14532D;
+}
+
+/* Custom Utilities & Styles */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(21, 128, 61, 0.1);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #14532D 0%, #15803D 50%, #22C55E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-green {
+  background: linear-gradient(135deg, #15803D 0%, #14532D 100%);
+}
+
+.bg-gradient-green-hover {
+  background: linear-gradient(135deg, #22C55E 0%, #15803D 100%);
+}
+
+.bg-gradient-light {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F0FDF4 100%);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fade-in Animation utility if needed */
+.fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
